@@ -42,7 +42,7 @@ public class Blindado {
     }
 
     public void exibirDetalhes() {
-        System.out.println("Blindado: " + this.nome + " | : R$" + this.peso + " | Qtd: " + this.calibre);
+        System.out.println("Blindado: " + this.nome + " | : T:" + this.peso + " | mm: " + this.calibre);
     }
 
     @Override
